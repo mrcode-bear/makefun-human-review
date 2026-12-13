@@ -4,10 +4,11 @@
 // written to /output/entry.txt with no trailing newline.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Revised after drafting: the product-review frame (graphics, battery,
-// beta knees) lands faster than the loading-screen angle it replaced.
+// Resubmitted 2026-12-13 after the first line slid from rank 55 to 171:
+// swapped the generic battery/knees frame for a fresher, more specific
+// angle — the 3 a.m. brain-tab pileup and useless customer support.
 const LINE =
-  "Beautiful graphics, terrible battery life: mine dies at 9 p.m., leaks when sad, and both knees arrived as a beta feature. ★★☆☆☆";
+  "Great hardware, awful software: my brain opens 47 tabs at 3 a.m., none useful, and support only asks if I've tried sleeping. ★★☆☆☆";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
